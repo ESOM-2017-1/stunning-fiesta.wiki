@@ -4,4 +4,4 @@ Every Astah plugin is a .jar file that can be installed by going on "Plugin List
 
 astahついてあらゆるプラグインは「Tools」の一覧の「Plugin List」で据え付けられる.jarファイルです。「Install」を選択し、プラグインについて.jarを選べます。その後プラグインを使えるのはastahを再始動する必要があります。
 
-Referência/Reference: http://astah.net/tutorials/plug-ins/plugin_tutorial_en/html/installplugin.html
+Referência/Reference/参照: http://astah.net/tutorials/plug-ins/plugin_tutorial_en/html/installplugin.html
