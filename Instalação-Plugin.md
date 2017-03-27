@@ -1,0 +1,1 @@
+É extremamente simples instalar um plugin já criado no Astah. Todo plugin para Astah é um arquivo .jar que pode ser adicionado no Astah acessando a aba "Plugin List" dentro de "Tools". Acessando esta área basta então selecionar "Install" e selecionar o .jar referente ao plugin a ser instalado. O Astah deve então ser reiniciado e plugin passa a estar utilizável.
