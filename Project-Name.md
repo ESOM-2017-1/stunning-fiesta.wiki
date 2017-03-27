@@ -1,1 +1,1 @@
-ECBfire
+The project shall henceforth be named... ECBfire!
