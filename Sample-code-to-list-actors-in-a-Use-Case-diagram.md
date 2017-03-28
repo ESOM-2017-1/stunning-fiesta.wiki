@@ -15,7 +15,7 @@
 
 `public class CountActors implements IPluginActionDelegate {`
 	
-        //run = "main" do plugin
+        `//run = "main" do plugin`
 	`public Object run(IWindow window) throws UnExpectedException` 
 	`{`
 		`try`
