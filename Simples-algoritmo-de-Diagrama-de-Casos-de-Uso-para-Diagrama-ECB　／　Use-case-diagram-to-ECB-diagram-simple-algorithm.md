@@ -45,8 +45,8 @@ connect the created Controller to the Entity
 ```
 
 Although, there are some limitations:
-- It assumes that there is a selected use case and there are author connected to it.
-- It's not adapted to support updates on the use case diagram, like create more authors, delete authors, change the use case's name or even delete it.
+- It assumes that there is a selected use case and there are actors connected to it.
+- It's not adapted to support updates on the use case diagram, like create more actors, delete actors, change the use case's name or even delete it.
 - It doesn't update as the user requests to be generated the ECB diagram for other use cases using the previous generated ECB diagram.
 
 In this sense, it's only for the first execution for an exclusive use case from an use case diagram.
