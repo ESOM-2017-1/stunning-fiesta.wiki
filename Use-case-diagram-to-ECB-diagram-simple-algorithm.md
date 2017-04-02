@@ -1,4 +1,4 @@
-The following algorithm is a simple way to transform a use case from an use case diagram to an Entity Control Boundary diagram.
+The following algorithm is a simple way to transform an use case from an use case diagram to an Entity Control Boundary diagram.
 
 ```
 for each Author connected to the selected use case:
