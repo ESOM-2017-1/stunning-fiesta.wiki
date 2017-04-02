@@ -1,4 +1,4 @@
-###Português
+### Português
 O seguinte algoritmo é uma forma simples de transformar um caso de uso de um diagrama de caso de uso para um diagrama ECB.
 
 ```
@@ -25,7 +25,7 @@ Embora, há algumas limitações:
 Com isso, funciona apenas na primeira execução para um caso de uso exclusivo de um diagrama de casos de uso.
 
 -----------------------------------------------------------------------------------------------------------------------
-###English
+### English
 The following algorithm is a simple way to transform an use case from an use case diagram to an Entity Control Boundary diagram.
 
 ```
