@@ -20,15 +20,21 @@ To install Maven use the following steps:
 astahにおいてインストール
 
 １）「Oracle JDK 8」をインストールします。
+
 ２）astahの「.deb」をダウンロードします。
+
 ３）「$sudo dpkg -i <PathTo.deb/.deb>」のコマンドを使います。
+
 ４）「$astah-pro」を運転します。
 	
 Mavenにおいてインストール
 
 １）「$sudo apt-get install maven」でMavenをダウンロード。
+
 ２）「$export JAVA_HOME=jdk-install-dir」で「JAVA_HOME」を決める。jdkのインストールパスを見つける考えものがあれば「$export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64de」を使うようにしてください。
+
 ３）「$export PATH=$JAVA_HOME/bin:$PATH」でパスにMavenを加える。
+
 ４）「$mvn --version」でMavenインストールの情報を手に入れる。不可のコンフィギュレーションのようになったらエラーメッセージを受ける。
 
 
