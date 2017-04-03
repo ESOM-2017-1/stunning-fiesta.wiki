@@ -21,7 +21,7 @@ astahにおいてインストール
 
 １）「Oracle JDK 8」をインストールします。
 
-２）astahの「.deb」をダウンロードします。
+２） astahの「.deb」をダウンロードします。
 
 ３）「$sudo dpkg -i <PathTo.deb/.deb>」のコマンドを使います。
 
