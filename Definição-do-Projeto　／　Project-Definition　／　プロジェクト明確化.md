@@ -16,3 +16,13 @@ The problem is the time it takes and the degree of repetition required to implem
 The product ECBfire is a plugin-based tool that is capable of automating the process of executing an ECB transformation, allowing performance of the same task in a reduced timeframe, with a lesser need for user input.
 
 Differently from m2t(Model to Text), M PLUS Plug-in, UML2c Plug-in, we are proposing a reduced scope, focusing on a single transformation, aiming for reduced delivery time and increased usability.
+
+----------------------------------------------------------------------------------------------------------------------
+
+### 日本語
+
+問題はロバストネス変換実現掛かる時間と繰り返し加減必要、それにさわれるのはモデル駆動アプローチの開発の質と掛かる時間、
+そこで普及の壁である。
+
+m2t(Model to Text)、 M PLUS Plug-in、 UML2c Plug-inのふうと違うアプローチのようにしていますから化したスコープと
+重点的変換一つで WIP
