@@ -1,7 +1,7 @@
 - André da Silva Antonitsch
 - Anny Figueira
 - Gabriel Giordani dos Santos
-- João Pedro Ramos Piant
+- João Pedro Ramos Pianta
 - Marco Mangan
 - Pedro Braga Alves
 - Pedro Elpidio Melha Lemos
