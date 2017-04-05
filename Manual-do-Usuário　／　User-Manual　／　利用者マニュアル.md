@@ -7,7 +7,7 @@ cd astah-script-plugin
 mvn install
 
 * Refer to [TO-DO] to Maven setup
-* If the build was succesfull, there will be a .jar in a /target/ dir
+* If the build was successful, there will be a .jar in a /target/ dir
 
 3. Open Astah.
 
