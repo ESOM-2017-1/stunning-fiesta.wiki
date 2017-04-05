@@ -1,6 +1,7 @@
 Português
 
 Integração utilizando o Travis
+
 URL: https://travis-ci.org/
 
 - Fazer sign in no Travis com a conta Github do projeto
@@ -13,6 +14,7 @@ URL: https://travis-ci.org/
 日本語
 
 「Travis」で統合
+
 URL: https://travis-ci.org/
 
 -　「Github」のプロジェクトアカウントで「Travis」にサインインします
