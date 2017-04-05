@@ -16,6 +16,8 @@ URL: https://travis-ci.org/
 URL: https://travis-ci.org/
 
 -　「Github」のプロジェクトアカウントで「Travis」にサインインします
+
 -　リポジトリを「Travis」とシンクロします
+
 -　「Travis」のプロフィールでリポジトリには「Travis CI」を可能にします
   
