@@ -47,13 +47,13 @@ astahにおいてインストール
 	
 Mavenにおいてインストール
 
-１）「$sudo apt-get install maven」でMavenをダウンロード。
+１）「$sudo apt-get install maven」でMavenをダウンロードします。
 
 ２）「$export JAVA_HOME=jdk-install-dir」で「JAVA_HOME」を決める。jdkのインストールパスを見つける考えものがあれば「$export JAVA_HOME=/usr/lib/jvm/java-1.8.0-openjdk-amd64de」を使うようにしてください。
 
-３）「$export PATH=$JAVA_HOME/bin:$PATH」でパスにMavenを加える。
+３）「$export PATH=$JAVA_HOME/bin:$PATH」でパスにMavenを加えます。
 
-４）「$mvn --version」でMavenインストールの情報を手に入れる。不可のコンフィギュレーションのようになったらエラーメッセージを受ける。
+４）「$mvn --version」でMavenインストールの情報を手に入れる。不可のコンフィギュレーションのようになったらエラーメッセージを受けます。
 
 
 
