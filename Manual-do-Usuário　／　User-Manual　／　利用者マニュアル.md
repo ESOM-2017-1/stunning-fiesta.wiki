@@ -25,12 +25,12 @@ mvn install
 
 ２．プロジェクトダイレクトリーで使うのは
 
-``
+```
 
 cd astah-script-plugin 
 
 mvn install
 
-``
+```
 
 ３．WIP
