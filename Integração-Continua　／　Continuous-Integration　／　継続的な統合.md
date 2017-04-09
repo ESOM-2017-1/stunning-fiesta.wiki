@@ -1,4 +1,4 @@
-Português
+### Português
 
 Integração utilizando o Travis
 
@@ -11,7 +11,20 @@ URL: https://travis-ci.org/
 - Entrar na profile do Travis, e habilite o Travis CI para o repositório que você quer build. 
 
 --------------------------------------------------------------------------------------------
-日本語
+### English
+
+Integration using Travis
+
+URL: https://travis-ci.org/
+
+- Sign in to Travis with project's Github account
+
+- Sync repository with Travis
+
+- Go to Travis' profile and enable Travis CI for the repository you want to build
+
+--------------------------------------------------------------------------------------------
+### 日本語
 
 「Travis」で統合
 
