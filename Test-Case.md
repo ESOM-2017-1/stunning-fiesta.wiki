@@ -1,4 +1,4 @@
-## On Terminal
+#### On Terminal
 
 Build Project Using Maven
 
@@ -8,7 +8,7 @@ Launch Astah
 
     % astah-launch
 
-## On Astah
+#### On Astah
 
 Create new Astah Project
 
