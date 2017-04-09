@@ -39,7 +39,7 @@ mvn install
 
 ```
 
-* Refer to [TO-DO] for Maven setup
+* Refer to [TO-DO] for Maven's setup
 * If the build was successful, there will be a .jar in a /target/ dir
 
 3. Open Astah.
@@ -64,4 +64,6 @@ mvn install
 
 ```
 
-３．WIP
+３．astahを開始します。
+
+４．「Help -> Plugin List -> Install」でjarを選びます。
