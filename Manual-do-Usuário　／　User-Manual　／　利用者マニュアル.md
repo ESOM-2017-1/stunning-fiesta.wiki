@@ -21,7 +21,7 @@ mvn install
 
 ステップ
 
-１．「git clone https://github.com/ESOM-2017-1/stunning-fiesta.git」でリポジトリをダウンロードします
+１．「git clone https://github.com/ESOM-2017-1/stunning-fiesta.git 」でリポジトリをダウンロードします
 
 ２．プロジェクトダイレクトリーの中で
 　　
