@@ -27,5 +27,6 @@ mvn install
 ``　
 　　　cd astah-script-plugin 
      mvn install
+``
 
 ３．WIP
