@@ -1,4 +1,4 @@
-### English
+``### English
 
 Steps:
 1. Download git repository:
@@ -24,9 +24,9 @@ mvn install
 １．「git clone https://github.com/ESOM-2017-1/stunning-fiesta.git 」でリポジトリをダウンロードします
 
 ２．プロジェクトダイレクトリーで
-　　´´´
+　　``
 　　cd astah-script-plugin
 　　mvn install
-   ´´´
+   ``
 
 ３．WIP
