@@ -7,6 +7,7 @@ git clone https://github.com/ESOM-2017-1/stunning-fiesta.git
 2. Dentro do repositório do projeto:
 
 ```
+
 cd astah-script-plugin
 
 mvn install
