@@ -21,8 +21,8 @@ Differently from m2t(Model to Text), M PLUS Plug-in, UML2c Plug-in, we are propo
 
 ### 日本語
 
-問題はロバストネス変換実現掛かる時間と繰り返し加減必要、それにさわれるのはモデル駆動アプローチの開発の質と掛かる時間、
+問題はロバストネス変換実現掛かる時間と繰り返し加減必要だし、それにさわれるのはモデル駆動アプローチの開発の質と掛かる時間、
 そこで普及の壁である。
 
-m2t(Model to Text)、 M PLUS Plug-in、 UML2c Plug-inのふうと違うアプローチのようにしていますから化したスコープと
-重点的変換一つで WIP
+m2t(Model to Text)、 M PLUS Plug-in、 UML2c Plug-inのふうと違うアプローチのようにしていますから減ったスコープと
+重点的変換一つで減った配達と増えた操作性を狙います。
