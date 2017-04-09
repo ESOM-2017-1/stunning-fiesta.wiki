@@ -17,7 +17,8 @@ Crie um novo projeto Astah
 
 Crie um novo diagrama de Caso de Uso
 
-Execute o ECBfire 
+Execute o ECBfire
+
     Tools | ECBfire | Execute
 
 Um novo diagrama de classe deverá ser criado
