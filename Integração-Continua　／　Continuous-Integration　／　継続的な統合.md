@@ -17,11 +17,11 @@ Integration using Travis
 
 URL: https://travis-ci.org/
 
-- Sign in to Travis with project's Github account
+- Sign in to Travis with the project's Github account.
 
-- Sync repository with Travis
+- Sync the repository with Travis.
 
-- Go to Travis' profile and enable Travis CI for the repository you want to build
+- Go to the Travis' profile and enable Travis CI for the repository you want to build
 
 --------------------------------------------------------------------------------------------
 ### 日本語
@@ -30,9 +30,9 @@ URL: https://travis-ci.org/
 
 URL: https://travis-ci.org/
 
--　「Github」のプロジェクトアカウントで「Travis」にサインインします
+-　「Github」のプロジェクトアカウントで「Travis」にサインインします。
 
--　リポジトリを「Travis」とシンクロします
+-　リポジトリを「Travis」とシンクロします。
 
--　「Travis」のプロフィールでリポジトリには「Travis CI」を可能にします
+-　「Travis」のプロフィールでリポジトリには「Travis CI」を可能にします。
   
