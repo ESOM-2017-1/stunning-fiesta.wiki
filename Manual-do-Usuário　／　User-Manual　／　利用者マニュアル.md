@@ -5,8 +5,13 @@ Passos:
 git clone https://github.com/ESOM-2017-1/stunning-fiesta.git
 
 2. Dentro do repositório do projeto:
+
+```
 cd astah-script-plugin
+
 mvn install
+
+```
 
 * Acesse [TO-DO] para instalação do Maven
 * Se o build foi realizado com sucesso, haverá um arquivo .jar em um diretório ´/target/´
