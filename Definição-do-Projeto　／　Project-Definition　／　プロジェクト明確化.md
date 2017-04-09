@@ -23,5 +23,7 @@ Differently from m2t(Model to Text), M PLUS Plug-in, UML2c Plug-in, we are propo
 問題はロバストネス変換実現掛かる時間と繰り返し加減必要だし、それにさわれるのはモデル駆動アプローチの開発の質と掛かる時間だし、
 そこで普及の壁である。
 
+ECBFireは自動的にロバストネス図に変換実行による同じ用の性能を減った期限で可能し、ユーザーインプット必要も減ります。
+
 m2t(Model to Text)、 M PLUS Plug-in、 UML2c Plug-inのふうと違うアプローチのようにしていますから減ったスコープと
 重点的変換一つで減った配達と増えた操作性を狙います。
