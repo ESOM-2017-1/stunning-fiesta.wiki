@@ -24,7 +24,9 @@ Steps:
 git clone https://github.com/ESOM-2017-1/stunning-fiesta.git
 
 2. Inside project directory:
+
 cd astah-script-plugin
+
 mvn install
 
 * Refer to [TO-DO] for Maven setup
