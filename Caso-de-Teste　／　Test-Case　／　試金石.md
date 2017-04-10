@@ -49,3 +49,30 @@ Execute ECBfire
     Tools | ECBFire | Execute
 
 A new Class Diagram should be created
+
+---------------------------------------------------------------
+
+### 日本語
+
+#### ターミナルで
+
+Mavenでプロジェクトをビルドします。
+```
+    % astah-build
+```
+
+astahを開始します。
+```
+    % astah-launch
+```
+### astahで
+ 
+astahプロジェクトを作成します。
+ 
+新ユースケース図を作成します。
+ 
+ECBfireを果たす。
+ 
+    Tools | ECBfire | Execute
+ 
+新図を作成するはずです。
